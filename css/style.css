@@ -148,7 +148,11 @@ main.db button:hover{border-color:var(--ink-2)}
 .db-img{grid-row:1/3;width:150px;height:150px;object-fit:cover;border-radius:14px;background:var(--bg)}
 .db-item.has-img .db-facts{grid-column:2}
 .db-item.has-img .db-sci{margin-bottom:4px}
-.db-item.has-img .db-foto{display:inline-block;margin:0 0 10px}
+.db-item.has-img .db-foto{display:inline-block;margin:0}
+.db-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:2px 0 12px}
+.db-buy{display:inline-flex;align-items:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 14px;border-radius:10px;min-height:40px}
+.db-buy:hover{background:var(--ink-2)}
+.db-notice{margin:0 0 16px}
 .db-name{font-size:20px;line-height:1.25;margin:0;overflow-wrap:anywhere;hyphens:auto}
 .db-sci{font-style:italic;color:var(--muted);margin:0 0 10px}
 .db-foto{align-self:start;font-size:15px;font-weight:600;color:var(--ink-2);white-space:nowrap}
