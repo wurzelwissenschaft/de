@@ -33,6 +33,7 @@ Links immer mit `target="_blank" rel="sponsored nofollow noopener"` und dem ✱ 
 
 ## Pflanzen-Datenbank
 - `zimmerpflanzen-datenbank.html` – 500 Zimmerpflanzen mit Filtern (Licht, Zimmer, Kategorie, Wasser, Luftfeuchtigkeit, Pflanzenlampe). Design unter „Pflanzen-Datenbank“ in `css/style.css`.
+- `aquarienpflanzen-datenbank.html` – 300 Aquarienpflanzen mit Filtern (Platz im Becken, CO₂, Licht, Wachstum, Schwierigkeit, Typ). Bilder in `bilder/aquarien/NNN.jpg` (480×480); die Liste `IMGS` in der Seite nennt die Nummern mit Bild.
 - Die Pflanzen stehen als Liste `DATA` im `<script>` am Ende der Datei: `[Deutscher Name, Wissenschaftlicher Name, Licht, Zimmer, Kategorie, Wasser, Luftfeuchte]`. Die Kürzel sind direkt darüber erklärt (`LIGHT`, `ROOM`, `CAT`, `WAT`, `HUM`).
 - Es werden keine Bilder oder Skripte von fremden Seiten geladen; „Foto ansehen“ ist nur ein Link zu Wikimedia Commons.
 - Pflanzenbilder: `bilder/pflanzen/NNN.jpg` (480 × 480 px, Nummer = Position in `DATA`, beginnend bei 001). Neue Nummer zusätzlich in `IMGS` im Script eintragen. Die Bilder sind KI-generiert (Hinweis steht unter der Liste).
